@@ -49,14 +49,18 @@ Example server URLs:
 - `https://opencarwings.viaaq.eu`
 - `https://your-private-server.example.com`
 - `http://192.168.1.10:8000`
+- `https://ocw.j7.no`
 
 ## Development notes
 
 This first version is based on:
 
 - the Homey structure from `homey-nissan-leaf`
+  - https://github.com/maccyber/homey-nissan-leaf
 - the REST flow used in `ha_opencarwings`
+  - https://github.com/czapeczek/ha_opencarwings
 - the API surface exposed by `opencarwings`
+  - https://github.com/developerfromjokela/opencarwings
 
 ## Disclaimer
 
