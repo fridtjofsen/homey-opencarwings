@@ -1,0 +1,38 @@
+{
+  "pair": {
+    "title": "Add OpenCarWings vehicle",
+    "intro_title": "Legacy Nissan EV setup",
+    "intro_body": "Use this app for older Nissan EVs that connect through an OpenCARWINGS-compatible REST server. You need a server URL, username, and password before continuing.",
+    "intro_bullets": "Use this app for legacy LEAF or compatible cars|Use your own private server or a trusted public server|If you have a newer Nissan Connect vehicle, use the other app instead",
+    "server_url": "Server URL",
+    "server_url_hint": "Example: https://opencarwings.viaaq.eu or your private server URL",
+    "username": "Username",
+    "password": "Password",
+    "poll": "Poll interval",
+    "poll_hint": "How often Homey should refresh the vehicle status",
+    "continue": "Continue",
+    "footer": "REST API only in v0.0.1. Public and private servers are supported when they expose an OpenCARWINGS-compatible REST API.",
+    "validating": "Checking your server and account...",
+    "connecting": "Connecting to your server...",
+    "preparing_title": "Preparing your vehicle",
+    "preparing_body": "We are signing in, checking your cars, and loading the first vehicle status.",
+    "preparing_hint": "The first sync may take up to 60 seconds. Older vehicles and private servers can be slower.",
+    "validation_server": "Enter the server URL",
+    "validation_username": "Enter your username",
+    "validation_password": "Enter your password",
+    "validation_poll": "Enter a valid poll interval",
+    "validation_failed": "Could not sign in or find any vehicles. Check the server URL, username, and password.",
+    "validation_http": "Could not reach the OpenCARWINGS server. Check the URL and try again.",
+    "list_empty": "No vehicles were found for this account.",
+    "add_failed": "Failed to add device"
+  },
+  "settings": {
+    "polling_group": "Refresh settings",
+    "polling_interval": "Poll interval (minutes)",
+    "polling_hint": "Use a longer interval for slower private servers or when you want fewer requests.",
+    "server_group": "Server",
+    "server_url": "Server URL",
+    "server_url_hint": "Base URL for your OpenCARWINGS-compatible REST server.",
+    "vin": "VIN"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "boolean",
+  "title": {
+    "en": "Connected",
+    "no": "Tilkoblet"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "toggle",
+  "insights": true,
+  "icon": "/assets/plug.svg"
+}

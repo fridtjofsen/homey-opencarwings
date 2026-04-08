@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      margin: 0;
+      padding: 24px;
+      color: #183028;
+      background: linear-gradient(180deg, #f4faf7 0%, #ffffff 100%);
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 24px;
+    }
+    p {
+      line-height: 1.45;
+      margin: 0 0 16px;
+    }
+    .panel {
+      background: #ffffff;
+      border: 1px solid #d8e6e0;
+      border-radius: 16px;
+      padding: 18px;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 25px rgba(47, 111, 94, 0.08);
+    }
+    .list {
+      margin: 0;
+      padding-left: 20px;
+    }
+    .hint {
+      font-size: 13px;
+      color: #537267;
+      margin-top: 6px;
+    }
+    .homey-form-group + .homey-form-group {
+      margin-top: 14px;
+    }
+    .footer {
+      font-size: 13px;
+      color: #537267;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="panel">
+    <h1 data-i18n="pair.intro_title"></h1>
+    <p data-i18n="pair.intro_body"></p>
+    <ul class="list" id="intro-bullets"></ul>
+  </div>
+
+  <div class="panel">
+    <fieldset class="homey-form-fieldset">
+      <div class="homey-form-group">
+        <label class="homey-form-label" for="serverUrl" data-i18n="pair.server_url"></label>
+        <input class="homey-form-input" id="serverUrl" type="text" value="https://opencarwings.viaaq.eu" inputmode="url" autocapitalize="off" autocomplete="url" />
+        <div class="hint" data-i18n="pair.server_url_hint"></div>
+      </div>
+
+      <div class="homey-form-group">
+        <label class="homey-form-label" for="username" data-i18n="pair.username"></label>
+        <input class="homey-form-input" id="username" type="text" value="" autocapitalize="off" autocomplete="username" />
+      </div>
+
+      <div class="homey-form-group">
+        <label class="homey-form-label" for="password" data-i18n="pair.password"></label>
+        <input class="homey-form-input" id="password" type="password" value="" autocomplete="current-password" />
+      </div>
+
+      <div class="homey-form-group">
+        <label class="homey-form-label" for="pollInterval" data-i18n="pair.poll"></label>
+        <input class="homey-form-input" id="pollInterval" type="number" value="15" min="1" max="1440" />
+        <div class="hint" data-i18n="pair.poll_hint"></div>
+      </div>
+    </fieldset>
+
+    <button id="save" class="homey-button-primary-full" data-i18n="pair.continue"></button>
+    <div class="footer" data-i18n="pair.footer"></div>
+  </div>
+
+  <script>
+    Homey.setTitle(Homey.__("pair.title"));
+
+    const bullets = (Homey.__("pair.intro_bullets") || "").split("|").filter(Boolean);
+    const bulletsEl = document.getElementById("intro-bullets");
+    bullets.forEach((bullet) => {
+      const item = document.createElement("li");
+      item.textContent = bullet;
+      bulletsEl.appendChild(item);
+    });
+
+    Homey.ready();
+
+    document.getElementById("save").addEventListener("click", async () => {
+      const payload = {
+        serverUrl: document.getElementById("serverUrl").value,
+        username: document.getElementById("username").value,
+        password: document.getElementById("password").value,
+        pollInterval: document.getElementById("pollInterval").value,
+      };
+
+      try {
+        Homey.showLoadingOverlay();
+        Homey.setTitle(Homey.__("pair.validating"));
+        await Homey.emit("validate", payload);
+        Homey.hideLoadingOverlay();
+        Homey.showView("list_devices");
+      } catch (error) {
+        Homey.hideLoadingOverlay();
+        Homey.setTitle(Homey.__("pair.title"));
+        Homey.alert(error, "error");
+      }
+    });
+  </script>
+</body>
+</html>

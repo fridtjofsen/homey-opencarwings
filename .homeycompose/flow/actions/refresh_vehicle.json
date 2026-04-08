@@ -1,0 +1,17 @@
+{
+  "title": {
+    "en": "Refresh vehicle data",
+    "no": "Oppdater kjoretoydata"
+  },
+  "hint": {
+    "en": "Request a fresh status update from the OpenCARWINGS server.",
+    "no": "Be om en ny statusoppdatering fra OpenCARWINGS-serveren."
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=opencarwings"
+    }
+  ]
+}

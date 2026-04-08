@@ -1,0 +1,32 @@
+{
+  "id": "io.opencarwings.homey",
+  "version": "0.0.1",
+  "compatibility": ">=12.3.0",
+  "sdk": 3,
+  "platforms": ["local"],
+  "brandColor": "#2f6f5e",
+  "name": {
+    "en": "OpenCarWings",
+    "no": "OpenCarWings"
+  },
+  "description": {
+    "en": "Connect legacy Nissan EVs to Homey using an OpenCARWINGS-compatible REST server.",
+    "no": "Koble eldre Nissan elbiler til Homey ved hjelp av en OpenCARWINGS-kompatibel REST-server."
+  },
+  "category": ["energy"],
+  "tags": {
+    "en": ["opencarwings", "leaf", "legacy", "ev", "carwings", "private server"],
+    "no": ["opencarwings", "leaf", "legacy", "elbil", "carwings", "privat server"]
+  },
+  "permissions": [],
+  "images": {
+    "small": "/assets/images/small.png",
+    "large": "/assets/images/large.png",
+    "xlarge": "/assets/images/xlarge.png"
+  },
+  "author": {
+    "name": "Steffen Fridtjofsen",
+    "email": "s@j7.no"
+  },
+  "support": "https://github.com/fridtjofsen/homey-opencarwings"
+}

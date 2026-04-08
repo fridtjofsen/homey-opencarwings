@@ -1,0 +1,15 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Range",
+    "no": "Rekkevidde"
+  },
+  "uiComponent": "sensor",
+  "getable": true,
+  "setable": false,
+  "units": "km",
+  "decimals": 0,
+  "min": 0,
+  "max": 500,
+  "icon": "/assets/range.svg"
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      text-align: center;
+      padding: 56px 24px;
+      margin: 0;
+      color: #183028;
+      background: radial-gradient(circle at top, #eff7f3 0%, #ffffff 72%);
+    }
+    h2 {
+      margin-bottom: 10px;
+    }
+    p {
+      line-height: 1.5;
+      max-width: 360px;
+      margin: 0 auto;
+    }
+    .spinner {
+      width: 42px;
+      height: 42px;
+      border: 4px solid #dbeae4;
+      border-top: 4px solid #2f6f5e;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+      margin: 24px auto;
+    }
+    .hint {
+      font-size: 13px;
+      color: #537267;
+      margin-top: 18px;
+    }
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <h2 data-i18n="pair.preparing_title"></h2>
+  <p data-i18n="pair.preparing_body"></p>
+  <div class="spinner"></div>
+  <p class="hint" data-i18n="pair.preparing_hint"></p>
+
+  <script>
+    Homey.ready();
+
+    Homey.on("continue", () => {
+      Homey.done();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "title": {
+    "en": "Stop climate control",
+    "no": "Stopp klimakontroll"
+  },
+  "hint": {
+    "en": "Send a climate stop command to the selected vehicle.",
+    "no": "Send en stoppkommando for klima til valgt kjoretoy."
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=opencarwings"
+    }
+  ]
+}

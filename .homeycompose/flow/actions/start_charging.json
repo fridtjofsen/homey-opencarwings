@@ -1,0 +1,17 @@
+{
+  "title": {
+    "en": "Start charging",
+    "no": "Start lading"
+  },
+  "hint": {
+    "en": "Send a charging start command to the selected vehicle.",
+    "no": "Send en ladestart-kommando til valgt kjoretoy."
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=opencarwings"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "title": {
+    "en": "Start climate control",
+    "no": "Start klimakontroll"
+  },
+  "hint": {
+    "en": "Send a climate start command to the selected vehicle.",
+    "no": "Send en startkommando for klima til valgt kjoretoy."
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=opencarwings"
+    }
+  ]
+}

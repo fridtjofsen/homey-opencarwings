@@ -1,0 +1,101 @@
+{
+  "name": {
+    "en": "OpenCarWings Vehicle",
+    "no": "OpenCarWings-kjoretoy"
+  },
+  "class": "other",
+  "connectivity": ["cloud"],
+  "capabilities": [
+    "measure_battery",
+    "measure_range",
+    "measure_odometer",
+    "measure_latitude",
+    "measure_longitude",
+    "onoff.climate",
+    "onoff_charging",
+    "charging_status",
+    "connected_status",
+    "refreshing_status"
+  ],
+  "energy": {
+    "batteries": ["INTERNAL"]
+  },
+  "images": {
+    "small": "/drivers/opencarwings/assets/images/small.png",
+    "large": "/drivers/opencarwings/assets/images/large.png"
+  },
+  "pair": [
+    {
+      "id": "start"
+    },
+    {
+      "id": "list_devices",
+      "template": "list_devices",
+      "navigation": {
+        "next": "add_devices"
+      }
+    },
+    {
+      "id": "add_devices",
+      "template": "add_devices"
+    }
+  ],
+  "settings": [
+    {
+      "type": "group",
+      "label": {
+        "en": "Refresh settings",
+        "no": "Oppdateringsinnstillinger"
+      },
+      "children": [
+        {
+          "id": "pollInterval",
+          "type": "number",
+          "label": {
+            "en": "Poll interval (minutes)",
+            "no": "Oppdateringsintervall (minutter)"
+          },
+          "value": 15,
+          "min": 1,
+          "max": 1440,
+          "hint": {
+            "en": "How often Homey refreshes data from the OpenCARWINGS server.",
+            "no": "Hvor ofte Homey henter data fra OpenCARWINGS-serveren."
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "label": {
+        "en": "Server",
+        "no": "Server"
+      },
+      "children": [
+        {
+          "id": "serverUrl",
+          "type": "text",
+          "label": {
+            "en": "Server URL",
+            "no": "Server-URL"
+          },
+          "value": "https://opencarwings.viaaq.eu",
+          "hint": {
+            "en": "OpenCARWINGS-compatible REST server URL. This can be a public server or your own private server for a modified TCU setup.",
+            "no": "URL til en OpenCARWINGS-kompatibel REST-server. Dette kan vare en offentlig server eller din egen private server for modifisert TCU-oppsett."
+          }
+        },
+        {
+          "id": "vin",
+          "type": "text",
+          "label": "VIN",
+          "value": "",
+          "hint": {
+            "en": "Vehicle Identification Number detected during pairing.",
+            "no": "Bilens VIN oppdaget under paring."
+          }
+        }
+      ]
+    }
+  ]
+}

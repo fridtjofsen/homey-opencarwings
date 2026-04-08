@@ -1,0 +1,12 @@
+{
+  "type": "boolean",
+  "title": {
+    "en": "Charging",
+    "no": "Lading"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "toggle",
+  "insights": true,
+  "icon": "/assets/charging.svg"
+}

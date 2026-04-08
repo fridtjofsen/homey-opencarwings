@@ -1,0 +1,14 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Latitude",
+    "no": "Breddegrad"
+  },
+  "units": "deg",
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/pin.svg",
+  "decimals": 6,
+  "insights": false
+}

@@ -1,0 +1,38 @@
+{
+  "pair": {
+    "title": "Legg til OpenCarWings-kjoretoy",
+    "intro_title": "Oppsett for eldre Nissan elbil",
+    "intro_body": "Bruk denne appen for eldre Nissan elbiler som kobles til via en OpenCARWINGS-kompatibel REST-server. Du trenger server-URL, brukernavn og passord for a fortsette.",
+    "intro_bullets": "Bruk denne appen for eldre LEAF eller kompatible biler|Bruk din egen private server eller en betrodd offentlig server|Hvis du har en nyere Nissan Connect-bil, bruk den andre appen i stedet",
+    "server_url": "Server-URL",
+    "server_url_hint": "Eksempel: https://opencarwings.viaaq.eu eller URL-en til din private server",
+    "username": "Brukernavn",
+    "password": "Passord",
+    "poll": "Oppdateringsintervall",
+    "poll_hint": "Hvor ofte Homey skal hente ny bilstatus",
+    "continue": "Fortsett",
+    "footer": "Kun REST API i v0.0.1. Offentlige og private servere stottes nar de eksponerer et OpenCARWINGS-kompatibelt REST API.",
+    "validating": "Kontrollerer server og konto...",
+    "connecting": "Kobler til serveren din...",
+    "preparing_title": "Klargjor kjoretoyet",
+    "preparing_body": "Vi logger inn, sjekker bilene dine og henter den forste bilstatusen.",
+    "preparing_hint": "Forste synk kan ta opptil 60 sekunder. Eldre biler og private servere kan vare tregere.",
+    "validation_server": "Skriv inn server-URL",
+    "validation_username": "Skriv inn brukernavn",
+    "validation_password": "Skriv inn passord",
+    "validation_poll": "Skriv inn et gyldig oppdateringsintervall",
+    "validation_failed": "Kunne ikke logge inn eller finne noen biler. Sjekk server-URL, brukernavn og passord.",
+    "validation_http": "Kunne ikke kontakte OpenCARWINGS-serveren. Sjekk URL-en og prov igjen.",
+    "list_empty": "Ingen kjoretoy ble funnet for denne kontoen.",
+    "add_failed": "Kunne ikke legge til enheten"
+  },
+  "settings": {
+    "polling_group": "Oppdateringsinnstillinger",
+    "polling_interval": "Oppdateringsintervall (minutter)",
+    "polling_hint": "Bruk et lengre intervall for tregere private servere eller nar du vil sende farre foresporsler.",
+    "server_group": "Server",
+    "server_url": "Server-URL",
+    "server_url_hint": "Basis-URL for din OpenCARWINGS-kompatible REST-server.",
+    "vin": "VIN"
+  }
+}
