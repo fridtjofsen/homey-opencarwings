@@ -1,0 +1,5 @@
+{
+  "0.0.1": {
+    "en": "Initial test release with OpenCARWINGS REST pairing, legacy vehicle discovery, basic status reporting, climate control, charge start, and flow cards for refresh and control actions."
+  }
+}
